@@ -72,13 +72,4 @@ All charts update instantly when a filter is applied.
 
 > The Map chart needs an internet connection to load.
 
----
-
-## 👤 Author
-
-**Hamroali Safarov** — Data Analyst
-Skills: SQL · Python (Pandas, NumPy) · Excel · Power BI
-
-📬 Telegram: [@Aliy_datadewloper](https://t.me/Aliy_datadewloper)
-
 ⭐ If you found this project useful, give it a star!
